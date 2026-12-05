@@ -4,7 +4,7 @@
 
 | 作品 | 下载完整技能包 | 查看示例 |
 |---|---|---|
-| 直播监控平台 | [room-live-monitor.zip](room-live-monitor.zip) | 解压后打开 `examples/互动回看.html`，点一条弹幕跳到录像对应位置。 |
+| [大冰的小屋 · 直播监控平台](./%E5%A4%A7%E5%86%B0%E7%9A%84%E5%B0%8F%E5%B1%8B%20%C2%B7%20%E7%9B%B4%E6%92%AD%E7%9B%91%E6%8E%A7%E5%B9%B3%E5%8F%B0.md) | [下载完整技能包](./%E5%A4%A7%E5%86%B0%E7%9A%84%E5%B0%8F%E5%B1%8B-%E7%9B%B4%E6%92%AD%E7%9B%91%E6%8E%A7%E5%B9%B3%E5%8F%B0.zip) | 解压后打开 `examples/互动回看.html`，点一条弹幕跳到录像对应位置。 |
 | 热点监控平台 | [music-hotspot-workbench.zip](music-hotspot-workbench.zip) | 解压后打开 `examples/热点监控工作台.html`，选择 2026-12-05，再切换音乐、话题或视频栏目。 |
 
 ## 直播监控
